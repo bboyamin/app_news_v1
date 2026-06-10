@@ -1,0 +1,5 @@
+streamlit
+requests
+urllib3
+python-dotenv
+extra-streamlit-components
